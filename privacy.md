@@ -8,7 +8,7 @@ Donautal Digital
 Benjamin Schulz  
 Ehinger Str. 10  
 89616 Rottenacker, Deutschland  
-E-Mail: support@spelrum.de
+E-Mail: support@donautal-digital.de
 
 ## Kurzfassung
 
@@ -87,7 +87,7 @@ Donautal Digital
 Benjamin Schulz  
 Ehinger Str. 10  
 89616 Rottenacker, Germany  
-Email: support@spelrum.de
+Email: support@donautal-digital.de
 
 ## Summary
 

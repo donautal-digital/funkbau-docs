@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+<title>Funkbau • fox den</title>
+<rect width="200" height="200" rx="48" fill="#083f40"/>
+<path d="M35 55L79 82H121L165 55L156 130L100 167L44 130Z" fill="#ff723e"/>
+<path fill="#fff1ce" d="M44 130L42 106Q77 100 100 138Q123 100 158 106L156 130L100 167Z"/>
+<path d="M87 136H113L100 150Z" fill="#083f40"/>
+<g fill="#083f40"><circle cx="72" cy="103" r="7"/><circle cx="128" cy="103" r="7"/></g>
+<path d="M72 48Q100 25 128 48M87 62Q100 51 113 62" fill="none" stroke="#90efbe" stroke-width="9" stroke-linecap="round"/>
+</svg>

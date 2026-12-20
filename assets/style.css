@@ -1,0 +1,153 @@
+/* The colors and the shapes come from the Funkbau app theme in lib/main.dart. */
+:root {
+  --color-primary: #083f40;
+  --color-accent: #ff723e;
+  --color-mint: #dcf7ea;
+  --color-signal: #90efbe;
+  --color-surface: #f8fbf7;
+  --color-outline: #a6c8bc;
+  --color-text-muted: #456560;
+  --radius-card: 28px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--color-surface);
+  color: var(--color-primary);
+  font-family: Roboto, system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 24px;
+  padding: 16px max(20px, calc((100% - 720px) / 2));
+  background: var(--color-primary);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  text-decoration: none;
+}
+
+.brand img {
+  border-radius: 12px;
+  outline: 2px solid var(--color-signal);
+}
+
+.site-header nav {
+  display: flex;
+  gap: 8px;
+}
+
+.site-header nav a {
+  padding: 8px 16px;
+  border-radius: 999px;
+  background: var(--color-mint);
+  color: var(--color-primary);
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.site-header nav a:hover,
+.site-header nav a:focus-visible {
+  background: var(--color-accent);
+}
+
+.page {
+  max-width: 720px;
+  margin: 32px auto;
+  padding: 8px 28px 28px;
+  background: #ffffff;
+  border: 1px solid var(--color-outline);
+  border-radius: var(--radius-card);
+}
+
+h1 {
+  margin: 28px 0 8px;
+  font-size: 32px;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+h2 {
+  margin: 36px 0 8px;
+  padding-left: 14px;
+  border-left: 6px solid var(--color-accent);
+  border-radius: 3px;
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+/* The line after a title holds the date of the policy. */
+h1 + p {
+  color: var(--color-text-muted);
+  font-size: 15px;
+}
+
+a {
+  color: var(--color-primary);
+  font-weight: 700;
+  text-decoration-color: var(--color-accent);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+
+ul {
+  padding-left: 22px;
+}
+
+li {
+  margin: 6px 0;
+}
+
+li::marker {
+  color: var(--color-accent);
+}
+
+hr {
+  height: 6px;
+  margin: 48px 0 16px;
+  border: 0;
+  border-radius: 3px;
+  background: var(--color-mint);
+}
+
+.site-footer {
+  padding: 0 20px 40px;
+  color: var(--color-text-muted);
+  font-size: 14px;
+  text-align: center;
+}
+
+@media (max-width: 760px) {
+  .page {
+    margin: 16px 12px 24px;
+    padding: 4px 20px 20px;
+  }
+
+  h1 {
+    font-size: 26px;
+  }
+}
