@@ -1,6 +1,4 @@
-<a id="de"></a>
-
-# Datenschutzerklärung für Funkbau
+# <a id="de"></a>Datenschutzerklärung für Funkbau
 
 Stand: 20. Dezember 2026
 
@@ -79,9 +77,7 @@ zeigt den aktuellen Stand.
 
 ---
 
-<a id="en"></a>
-
-# Privacy Policy for Funkbau
+# <a id="en"></a>Privacy Policy for Funkbau
 
 Last updated: 20 December 2026
 
