@@ -1,3 +1,5 @@
+<a id="de"></a>
+
 # Datenschutzerklärung für Funkbau
 
 Stand: 20. Dezember 2026
@@ -76,6 +78,8 @@ Wenn sich die App ändert, passen wir diese Erklärung an. Das Datum am Anfang
 zeigt den aktuellen Stand.
 
 ---
+
+<a id="en"></a>
 
 # Privacy Policy for Funkbau
 

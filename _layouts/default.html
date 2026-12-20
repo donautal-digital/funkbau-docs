@@ -14,10 +14,13 @@
       <img src="{{ '/assets/funkbau.svg' | relative_url }}" alt="" width="44" height="44">
       <span>Funkbau</span>
     </a>
-    <nav>
-      <a href="{{ '/privacy' | relative_url }}">Datenschutz</a>
-      <a href="{{ '/privacy' | relative_url }}#privacy-policy-for-funkbau">Privacy</a>
+    {% comment %} Each document holds all languages. The anchors #de and #en select one. {% endcomment %}
+    {% if page.url != '/' %}
+    <nav aria-label="Sprache / Language">
+      <a href="#de">DE</a>
+      <a href="#en">EN</a>
     </nav>
+    {% endif %}
   </header>
   <main class="page">
     {{ content }}
