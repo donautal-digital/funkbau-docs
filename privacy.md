@@ -4,10 +4,11 @@ Stand: 20. Dezember 2026
 
 ## Verantwortlicher
 
-[VORNAME NACHNAME]
-[STRASSE HAUSNUMMER]
-[PLZ ORT], Deutschland
-E-Mail: [E-MAIL-ADRESSE]
+Donautal Digital  
+Benjamin Schulz  
+Ehinger Str. 10  
+89616 Rottenacker, Deutschland  
+E-Mail: support@spelrum.de
 
 ## Kurzfassung
 
@@ -82,10 +83,11 @@ Last updated: 20 December 2026
 
 ## Controller
 
-[FIRST NAME LAST NAME]
-[STREET AND NUMBER]
-[POSTAL CODE AND CITY], Germany
-Email: [EMAIL ADDRESS]
+Donautal Digital  
+Benjamin Schulz  
+Ehinger Str. 10  
+89616 Rottenacker, Germany  
+Email: support@spelrum.de
 
 ## Summary
 
